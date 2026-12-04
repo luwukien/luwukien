@@ -7,7 +7,13 @@
 </div>
 
 ---
-I’m a **Software Engineering** student at **FPT University of Hanoi**, deeply passionate about AI and emerging technologies. I'm currently exploring the world of LLMs and RAG systems, and I'm still deciding whether my future lies in AI research or engineering. Either way, I love building intelligent systems and am always eager to learn and experiment with the latest tech.
+**About me**
+
+Hi! I'm a **3rd-year Software Engineering student at FPT University** passionate about **Software Engineering, AI Engineering, Agentic AI, LLMs, RAG, and AI Automation**.
+
+I enjoy going to gym with bros, reading papers, building practical AI systems, experimenting with new architectures. I'm particularly interested in **AI agents, tool use, workflow orchestration, and intelligent automation**.
+
+Always learning, building, breaking things, and figuring out how to make AI systems more useful and less cost for enterprise.
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/luwukien)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/goodreads.svg' alt='goodreads' height='40'>](https://www.goodreads.com/user/show/171764870-kienchi-luu)  
 
